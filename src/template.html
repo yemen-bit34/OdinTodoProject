@@ -7,10 +7,27 @@
 </head>
 <body>
      
-    <div style="text-align: center;">
-        <h1>welcome to...</h1>
-        <p><code>Al$haib</code></p>
-    </div>
-    <div id="greeting"></div>
+  <div id="projects-container">
+    <!-- المشاريع ستضاف هنا -->
+</div>
+
+<form id="add-project-form">
+    <input type="text" id="project-name" placeholder="Project Name">
+    <textarea id="project-desc" placeholder="Description"></textarea>
+    <button type="submit">Add Project</button>
+</form>
+
+<form id="add-todo-form">
+    <input type="text" id="todo-title" placeholder="Todo Title">
+    <textarea id="todo-desc" placeholder="Description"></textarea>
+    <input type="date" id="todo-dueDate">
+    <select id="todo-priority">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+    </select>
+    <button type="submit">Add Todo</button>
+</form>
+
 </body>
 </html>
