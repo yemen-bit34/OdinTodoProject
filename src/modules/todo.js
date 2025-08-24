@@ -6,6 +6,7 @@ export class CreateTodo {
         this.dueDate = dueDate || new Date();
         this.priority = priority;
         this.complete = false;
+        this.expanded = false;
         }
         toggleComplete(){
             this.complete = !this.complete;
